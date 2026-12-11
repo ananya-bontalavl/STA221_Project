@@ -1,0 +1,11 @@
+class,Train,Validation,Test
+AnnualCrop,2100,600,300
+Forest,2100,600,300
+HerbaceousVegetation,2100,600,300
+Highway,1750,500,250
+Industrial,1750,500,250
+Pasture,1400,400,200
+PermanentCrop,1750,500,250
+Residential,2100,600,300
+River,1750,500,250
+SeaLake,2100,600,300
